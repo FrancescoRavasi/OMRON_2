@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impostazioni OMRON</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182538;font:16px system-ui}main{max-width:1000px;margin:32px auto;padding:24px}h1{margin-bottom:4px}section{background:white;border:1px solid #dce2eb;border-radius:12px;padding:20px;margin:20px 0}input,button{font:inherit;padding:8px;border:1px solid #bac5d3;border-radius:6px}button{cursor:pointer;background:white}button:hover{background:#e8eef8}.primary{background:#1759ad;color:white}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:7px;border-bottom:1px solid #e1e5eb}td input:not([type=checkbox]){width:100%}.muted{color:#53647a}#status{margin-left:12px} .scroll{overflow:auto}
+</style>
+<main><h1>Impostazioni OMRON</h1><p class="muted">Configurazione locale del report e della ricerca</p>
+<section><h2>Ricerca</h2><label>Codice singolo <input id="query" placeholder="Vuoto = scansione completa"></label></section>
+<section><h2>Filtro prodotti</h2><label><input id="discontinued" type="checkbox"> Includi prodotti con stato discontinued</label><p class="muted">Se disattivato, i prodotti il cui stato contiene discontinued vengono esclusi. I codici duplicati restano esclusi.</p></section>
+<section><h2>Colonne Excel</h2><p class="muted">I prefissi search e detail indicano ricerca e dettaglio. Seleziona i campi, cambia le intestazioni e usa le frecce per riordinarli. I nuovi campi rilevati durante una scansione compaiono dopo aver copiato field_catalog.json nella cartella data/products.</p>
+<div class="scroll"><table><thead><tr><th>Usa</th><th>Colonna</th><th>Campo JSON</th><th>Intestazione</th><th>Ordine</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p><button id="add">+ Aggiungi campo</button></p></section>
+<button class="primary" id="save">Salva impostazioni</button><button id="reload">Ricarica salvate</button><span id="status" role="status"></span>
+</main>
+<script>
+let columns=[];
+const rows=document.getElementById('rows'), statusEl=document.getElementById('status');
+function letter(n){let s='';for(n++;n;n=Math.floor((n-1)/26))s=String.fromCharCode(65+(n-1)%26)+s;return s}
+function render(){
+ rows.replaceChildren();let pos=0;
+ columns.forEach((c,i)=>{
+  const tr=document.createElement('tr');rows.append(tr);
+  function cell(el){const td=document.createElement('td');td.append(el);tr.append(td)}
+  const check=document.createElement('input');check.type='checkbox';check.checked=c.enabled;
+  check.onchange=()=>{c.enabled=check.checked;render()};cell(check);
+  const number=document.createElement('span');number.textContent=c.enabled?letter(pos++):'—';cell(number);
+  for(const key of ['key','label']){const input=document.createElement('input');input.value=c[key];input.oninput=()=>c[key]=input.value;cell(input)}
+  const controls=document.createElement('span');
+  for(const [text,delta] of [['↑',-1],['↓',1]]){const b=document.createElement('button');b.textContent=text;b.disabled=i+delta<0||i+delta>=columns.length;b.onclick=()=>{[columns[i],columns[i+delta]]=[columns[i+delta],columns[i]];render()};controls.append(b)}
+  cell(controls);
+ });
+}
+async function load(){try{const r=await fetch('/settings');if(!r.ok)throw Error('Lettura fallita');const d=await r.json();columns=d.columns;document.getElementById('discontinued').checked=!!d.include_discontinued;document.getElementById('query').value=d.single_query||'';render();statusEl.textContent='Impostazioni caricate'}catch(e){statusEl.textContent=e.message}}
+document.getElementById('add').onclick=()=>{columns.push({key:'',label:'',enabled:true});render()};
+document.getElementById('reload').onclick=load;
+document.getElementById('save').onclick=async()=>{try{const r=await fetch('/settings',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({columns,include_discontinued:document.getElementById('discontinued').checked,single_query:document.getElementById('query').value})});const d=await r.json();if(!r.ok)throw Error(d.error);statusEl.textContent='Salvato'}catch(e){statusEl.textContent=e.message}};
+load();
+</script></html>

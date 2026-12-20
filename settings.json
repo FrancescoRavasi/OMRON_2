@@ -1,0 +1,721 @@
+{
+  "columns": [
+    {
+      "key": "colonna_a",
+      "label": "ShortItem No",
+      "enabled": true
+    },
+    {
+      "key": "item_name",
+      "label": "Item Number",
+      "enabled": true
+    },
+    {
+      "key": "catalog_description",
+      "label": "Catalog Description",
+      "enabled": true
+    },
+    {
+      "key": "oc_code",
+      "label": "Item Code",
+      "enabled": true
+    },
+    {
+      "key": "european_quantity",
+      "label": "Available Quantity",
+      "enabled": true
+    },
+    {
+      "key": "stocked_item_indicator",
+      "label": "Stock Type code",
+      "enabled": true
+    },
+    {
+      "key": "colonna_g",
+      "label": "Class Code",
+      "enabled": true
+    },
+    {
+      "key": "colonna_h",
+      "label": "Vendor Name",
+      "enabled": true
+    },
+    {
+      "key": "description_i",
+      "label": "Item Long Description Italian",
+      "enabled": true
+    },
+    {
+      "key": "description_j",
+      "label": "Item Long Description English",
+      "enabled": true
+    },
+    {
+      "key": "colonna_k",
+      "label": "MS Item Flash Message",
+      "enabled": true
+    },
+    {
+      "key": "discount_family_code",
+      "label": "Discount Family Code",
+      "enabled": true
+    },
+    {
+      "key": "discount_family",
+      "label": "Discount Family Description",
+      "enabled": true
+    },
+    {
+      "key": "list_price",
+      "label": "CLP",
+      "enabled": true
+    },
+    {
+      "key": "colonna_o",
+      "label": "Future Quantity",
+      "enabled": true
+    },
+    {
+      "key": "classification",
+      "label": "GSS/RSS",
+      "enabled": true
+    },
+    {
+      "key": "colonna_q",
+      "label": "SSQ",
+      "enabled": true
+    },
+    {
+      "key": "lead_time_in_weeks",
+      "label": "Lead Time",
+      "enabled": true
+    },
+    {
+      "key": "metel_code",
+      "label": "Metel Code",
+      "enabled": true
+    },
+    {
+      "key": "search.status_text",
+      "label": "status_text",
+      "enabled": false
+    },
+    {
+      "key": "search.statusText",
+      "label": "statusText",
+      "enabled": false
+    },
+    {
+      "key": "search.status",
+      "label": "status",
+      "enabled": false
+    },
+    {
+      "key": "search.oc_code",
+      "label": "oc_code",
+      "enabled": false
+    },
+    {
+      "key": "search.name",
+      "label": "name",
+      "enabled": false
+    },
+    {
+      "key": "search.list_price",
+      "label": "list_price",
+      "enabled": false
+    },
+    {
+      "key": "search.net_price_eur",
+      "label": "net_price_eur",
+      "enabled": false
+    },
+    {
+      "key": "search.item_name",
+      "label": "item_name",
+      "enabled": false
+    },
+    {
+      "key": "search.description",
+      "label": "description",
+      "enabled": false
+    },
+    {
+      "key": "detail.item_name",
+      "label": "item_name",
+      "enabled": false
+    },
+    {
+      "key": "detail.catalog_description",
+      "label": "catalog_description",
+      "enabled": false
+    },
+    {
+      "key": "detail.european_quantity",
+      "label": "european_quantity",
+      "enabled": false
+    },
+    {
+      "key": "detail.stocked_item_indicator",
+      "label": "stocked_item_indicator",
+      "enabled": false
+    },
+    {
+      "key": "detail.description",
+      "label": "description",
+      "enabled": false
+    },
+    {
+      "key": "detail.discount_family_code",
+      "label": "discount_family_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.discount_family",
+      "label": "discount_family",
+      "enabled": false
+    },
+    {
+      "key": "detail.classification",
+      "label": "classification",
+      "enabled": false
+    },
+    {
+      "key": "detail.lead_time_in_weeks",
+      "label": "lead_time_in_weeks",
+      "enabled": false
+    },
+    {
+      "key": "detail.metel_code",
+      "label": "metel_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.cad_library_title",
+      "label": "cad_library_title",
+      "enabled": false
+    },
+    {
+      "key": "detail.catalogue_product_url",
+      "label": "catalogue_product_url",
+      "enabled": false
+    },
+    {
+      "key": "detail.country_of_origin",
+      "label": "country_of_origin",
+      "enabled": false
+    },
+    {
+      "key": "detail.datasheets",
+      "label": "datasheets",
+      "enabled": false
+    },
+    {
+      "key": "detail.discontinuation_date",
+      "label": "discontinuation_date",
+      "enabled": false
+    },
+    {
+      "key": "detail.discontinuation_notice_download_url",
+      "label": "discontinuation_notice_download_url",
+      "enabled": false
+    },
+    {
+      "key": "detail.discontinuation_notice_label",
+      "label": "discontinuation_notice_label",
+      "enabled": false
+    },
+    {
+      "key": "detail.discount_group",
+      "label": "discount_group",
+      "enabled": false
+    },
+    {
+      "key": "detail.discount_group_code",
+      "label": "discount_group_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.e_number",
+      "label": "e_number",
+      "enabled": false
+    },
+    {
+      "key": "detail.ean_code",
+      "label": "ean_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.el_number",
+      "label": "el_number",
+      "enabled": false
+    },
+    {
+      "key": "detail.family_url",
+      "label": "family_url",
+      "enabled": false
+    },
+    {
+      "key": "detail.highlight_request_leadtime",
+      "label": "highlight_request_leadtime",
+      "enabled": false
+    },
+    {
+      "key": "detail.id",
+      "label": "id",
+      "enabled": false
+    },
+    {
+      "key": "detail.jde_description",
+      "label": "jde_description",
+      "enabled": false
+    },
+    {
+      "key": "detail.local_quantity",
+      "label": "local_quantity",
+      "enabled": false
+    },
+    {
+      "key": "detail.local_quantity_country",
+      "label": "local_quantity_country",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.add_accessories_to_list_info",
+      "label": "my_list_sitetext.add_accessories_to_list_info",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.add_product_to_list",
+      "label": "my_list_sitetext.add_product_to_list",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.add_product_to_list_tooltip_text",
+      "label": "my_list_sitetext.add_product_to_list_tooltip_text",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.add_product_to_new_list_text",
+      "label": "my_list_sitetext.add_product_to_new_list_text",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.catalogue_button",
+      "label": "my_list_sitetext.catalogue_button",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.clear_selection",
+      "label": "my_list_sitetext.clear_selection",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.copy_link_button",
+      "label": "my_list_sitetext.copy_link_button",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.create_new_list",
+      "label": "my_list_sitetext.create_new_list",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.create_new_list_header",
+      "label": "my_list_sitetext.create_new_list_header",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.default_list_description",
+      "label": "my_list_sitetext.default_list_description",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.default_list_name",
+      "label": "my_list_sitetext.default_list_name",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.done",
+      "label": "my_list_sitetext.done",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.edit_list",
+      "label": "my_list_sitetext.edit_list",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.edit_title",
+      "label": "my_list_sitetext.edit_title",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.export",
+      "label": "my_list_sitetext.export",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.heading",
+      "label": "my_list_sitetext.heading",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.how_to_use_introduction",
+      "label": "my_list_sitetext.how_to_use_introduction",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.introduction_logged_in",
+      "label": "my_list_sitetext.introduction_logged_in",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.introduction_not_logged_in",
+      "label": "my_list_sitetext.introduction_not_logged_in",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.link_copied",
+      "label": "my_list_sitetext.link_copied",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.list_description",
+      "label": "my_list_sitetext.list_description",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.list_name",
+      "label": "my_list_sitetext.list_name",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.list_name_required",
+      "label": "my_list_sitetext.list_name_required",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.login_notice_body",
+      "label": "my_list_sitetext.login_notice_body",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.login_notice_header",
+      "label": "my_list_sitetext.login_notice_header",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.modified",
+      "label": "my_list_sitetext.modified",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.no_products_added",
+      "label": "my_list_sitetext.no_products_added",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.placeholder_heading",
+      "label": "my_list_sitetext.placeholder_heading",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.placeholder_text",
+      "label": "my_list_sitetext.placeholder_text",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.product_selection",
+      "label": "my_list_sitetext.product_selection",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.quote_heading",
+      "label": "my_list_sitetext.quote_heading",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.remove_item",
+      "label": "my_list_sitetext.remove_item",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.remove_item_notification",
+      "label": "my_list_sitetext.remove_item_notification",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.remove_list",
+      "label": "my_list_sitetext.remove_list",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.remove_list_error",
+      "label": "my_list_sitetext.remove_list_error",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.remove_list_notification",
+      "label": "my_list_sitetext.remove_list_notification",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.remove_product_from_list_tooltip_text",
+      "label": "my_list_sitetext.remove_product_from_list_tooltip_text",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.save_to_list",
+      "label": "my_list_sitetext.save_to_list",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.saved_to_list",
+      "label": "my_list_sitetext.saved_to_list",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.share",
+      "label": "my_list_sitetext.share",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.share_introduction",
+      "label": "my_list_sitetext.share_introduction",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.show_all_accessories",
+      "label": "my_list_sitetext.show_all_accessories",
+      "enabled": false
+    },
+    {
+      "key": "detail.my_list_sitetext.update_button",
+      "label": "my_list_sitetext.update_button",
+      "enabled": false
+    },
+    {
+      "key": "detail.net_price_available",
+      "label": "net_price_available",
+      "enabled": false
+    },
+    {
+      "key": "detail.net_weight",
+      "label": "net_weight",
+      "enabled": false
+    },
+    {
+      "key": "detail.net_weight_human",
+      "label": "net_weight_human",
+      "enabled": false
+    },
+    {
+      "key": "detail.oc_code",
+      "label": "oc_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.pim_code",
+      "label": "pim_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.product_cad_library",
+      "label": "product_cad_library",
+      "enabled": false
+    },
+    {
+      "key": "detail.product_datasheets",
+      "label": "product_datasheets",
+      "enabled": false
+    },
+    {
+      "key": "detail.product_eplan_url",
+      "label": "product_eplan_url",
+      "enabled": false
+    },
+    {
+      "key": "detail.product_family_url",
+      "label": "product_family_url",
+      "enabled": false
+    },
+    {
+      "key": "detail.replacement",
+      "label": "replacement",
+      "enabled": false
+    },
+    {
+      "key": "detail.replacement_oc_code",
+      "label": "replacement_oc_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.replacement_pim_code",
+      "label": "replacement_pim_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.replacement_type",
+      "label": "replacement_type",
+      "enabled": false
+    },
+    {
+      "key": "detail.rohs_contact_url",
+      "label": "rohs_contact_url",
+      "enabled": false
+    },
+    {
+      "key": "detail.rohs_disclaimer",
+      "label": "rohs_disclaimer",
+      "enabled": false
+    },
+    {
+      "key": "detail.rohs_footnote",
+      "label": "rohs_footnote",
+      "enabled": false
+    },
+    {
+      "key": "detail.rohs_table",
+      "label": "rohs_table",
+      "enabled": false
+    },
+    {
+      "key": "detail.rohs_title",
+      "label": "rohs_title",
+      "enabled": false
+    },
+    {
+      "key": "detail.rohs_weee_sentence",
+      "label": "rohs_weee_sentence",
+      "enabled": false
+    },
+    {
+      "key": "detail.rplnshmt_lead_tm",
+      "label": "rplnshmt_lead_tm",
+      "enabled": false
+    },
+    {
+      "key": "detail.show_compliancy_info",
+      "label": "show_compliancy_info",
+      "enabled": false
+    },
+    {
+      "key": "detail.show_european_quantity",
+      "label": "show_european_quantity",
+      "enabled": false
+    },
+    {
+      "key": "detail.show_european_quantity_code",
+      "label": "show_european_quantity_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.status_text",
+      "label": "status_text",
+      "enabled": false
+    },
+    {
+      "key": "detail.stock_product",
+      "label": "stock_product",
+      "enabled": false
+    },
+    {
+      "key": "detail.tariff_code",
+      "label": "tariff_code",
+      "enabled": false
+    },
+    {
+      "key": "detail.user_authenticated",
+      "label": "user_authenticated",
+      "enabled": false
+    },
+    {
+      "key": "detail.visual",
+      "label": "visual",
+      "enabled": false
+    },
+    {
+      "key": "detail.visual_url",
+      "label": "visual_url",
+      "enabled": false
+    },
+    {
+      "key": "search.classification",
+      "label": "classification",
+      "enabled": false
+    },
+    {
+      "key": "search.discontinuation_date",
+      "label": "discontinuation_date",
+      "enabled": false
+    },
+    {
+      "key": "search.discount_agreement_discount",
+      "label": "discount_agreement_discount",
+      "enabled": false
+    },
+    {
+      "key": "search.id",
+      "label": "id",
+      "enabled": false
+    },
+    {
+      "key": "search.net_price_available",
+      "label": "net_price_available",
+      "enabled": false
+    },
+    {
+      "key": "search.pim_code",
+      "label": "pim_code",
+      "enabled": false
+    },
+    {
+      "key": "search.premium_customer_price",
+      "label": "premium_customer_price",
+      "enabled": false
+    },
+    {
+      "key": "search.replacement",
+      "label": "replacement",
+      "enabled": false
+    },
+    {
+      "key": "search.replacement_pim_code",
+      "label": "replacement_pim_code",
+      "enabled": false
+    },
+    {
+      "key": "search.show_net_price",
+      "label": "show_net_price",
+      "enabled": false
+    },
+    {
+      "key": "search.show_net_price_eur",
+      "label": "show_net_price_eur",
+      "enabled": false
+    },
+    {
+      "key": "search.show_prices",
+      "label": "show_prices",
+      "enabled": false
+    },
+    {
+      "key": "search.stock_quantity",
+      "label": "stock_quantity",
+      "enabled": false
+    },
+    {
+      "key": "search.stocked_item_indicator",
+      "label": "stocked_item_indicator",
+      "enabled": false
+    },
+    {
+      "key": "search.user_country_code",
+      "label": "user_country_code",
+      "enabled": false
+    }
+  ],
+  "single_query": "",
+  "include_discontinued": true
+}
